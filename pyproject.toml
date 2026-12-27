@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "lextrade-kernel"
+version = "0.2.0"
+description = "Dual-use deterministic customs classification, valuation, and proof-carrying verification kernel (Phase 1 v0.2.0)"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+dev = [
+    "sympy>=1.12",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
