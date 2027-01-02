@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "lextrade-kernel"
+version = "0.3.3"
+description = "Dual-use deterministic customs kernel, USITC HTSUS compiler, counterfactual mutator, and Prime Intellect verifiers v1 RL taskset"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+dev = [
+    "sympy>=1.12",
+]
+verifiers = [
+    "verifiers>=0.5.0",
+    "datasets>=2.18.0",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
